@@ -1,0 +1,46 @@
+body{
+    color: white;
+}
+
+video{
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+}
+
+.logo{
+    font-family: fantasy;
+    font-weight: bold;
+}
+
+.d{
+    margin-top: 100px;
+}
+
+.bigt{
+    font-size: 60px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: bold;
+}
+
+.smallt{
+    margin-top: 20px;
+    font-size: 30px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: bold;
+}
+
+.kep{
+    rotate: 10deg;
+    margin-left: 40px;
+}
+
+.bgs{
+    background-color: rgba(0, 94, 255, 0.381);
+    border-radius: 8px;
+    padding: 5px;
+}
